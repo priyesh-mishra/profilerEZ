@@ -1,0 +1,22 @@
+# Environment / credentials — never commit these
+.env
+
+# Logs
+*.log
+profilerEZ.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
